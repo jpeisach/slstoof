@@ -1,7 +1,5 @@
 package com.github.itzswirlz.slstoof.block;
 
-import com.mojang.serialization.MapCodec;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
@@ -13,12 +11,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CopperFireBlock extends BaseFireBlock {
-    public static final MapCodec<CopperFireBlock> CODEC = simpleCodec(CopperFireBlock::new);
-
-	public MapCodec<CopperFireBlock> codec() {
-		return CODEC;
-	}
-
     // TODO: Do we want copper fires to oxidize?
     public CopperFireBlock(BlockBehaviour.Properties properties) {
         super(properties, 1.0F);

@@ -1,10 +1,7 @@
 package com.github.itzswirlz.slstoof.block;
 
-import com.mojang.serialization.MapCodec;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelReader;
@@ -15,12 +12,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class RedstoneFireBlock extends BaseFireBlock {
-	public static final MapCodec<RedstoneFireBlock> CODEC = simpleCodec(RedstoneFireBlock::new);
-
-	public MapCodec<RedstoneFireBlock> codec() {
-		return CODEC;
-	}
-
 	// TODO: Do we want copper fires to oxidize?
 	public RedstoneFireBlock(BlockBehaviour.Properties properties) {
 		super(properties, 1.0F);
